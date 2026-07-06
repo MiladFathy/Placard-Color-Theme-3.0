@@ -1,0 +1,75 @@
+{
+	"name": "dragan-color-theme",
+	"displayName": "Dragan Color Theme",
+	"description": "A Beautiful Dark Color Theme For VSCode",
+	"version": "3.0.0",
+	"engines": {
+		"vscode": "^1.127.0"
+	},
+	"publisher": "Miladfathy",
+	"author": {
+		"name": "Miladfathy",
+		"url": "https://github.com/miladfathy",
+		"email": "miladfathylangeriz@gmail.com"
+	},
+	"repository": {
+		"url": "https://github.com/MiladFathy/Placard-Color-Theme-3.0"
+	},
+	"icon": "image/icon.png",
+	"keywords": [
+		"dark",
+		"theme",
+		"dark theme",
+		"dark theme vscode",
+		"vscode",
+		"vscode insider",
+		"beautiful",
+		"colorful",
+		"colourful",
+		"rainbow",
+		"rainbow color theme",
+		"beautiful color theme",
+		"colorize color theme",
+		"tiny theme",
+		"best dark theme",
+		"html",
+		"css",
+		"scss",
+		"javascript",
+		"js",
+		"typescript",
+		"tsx",
+		"react",
+		"vue",
+		"php",
+		"laravel",
+		"python",
+		"django",
+		"java",
+		"c++",
+		"c#",
+		"go",
+		"rust",
+		"ruby",
+		"kotlin",
+		"dart",
+		"json"
+	],
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Dragan Dark (Stable)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/dragan-stable-dark.json"
+			},
+			{
+				"label": "Dragan Dark (Insiders)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/dragan-insiders-dark.json"
+			}
+		]
+	}
+}
